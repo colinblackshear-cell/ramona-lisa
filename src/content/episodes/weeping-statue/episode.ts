@@ -50,6 +50,13 @@ const art = {
     height: 844,
     status: "canon",
   },
+  atticChair: {
+    src: `${A}attic-chair-refuse.webp`,
+    alt: "Ramona lounges in her armchair, arms folded, one eye half open and utterly unimpressed, while Kit leans over the armrest, eager and grinning.",
+    width: 1536,
+    height: 1024,
+    status: "canon",
+  },
   attic: {
     src: `${A}attic-wake.webp`,
     alt: "A cluttered Bloomsbury attic at night under a moonlit skylight. Ramona sleeps sprawled in a worn armchair, arms folded, while Kit flies in through a round window, mouth open mid-shout.",
@@ -860,9 +867,9 @@ export const weepingStatue: Episode = {
         },
         {
           id: "attic-chair",
-          art: art.attic,
-          anchors: { ramona: { x: 22, y: 42 }, kit: { x: 72, y: 28 } },
-          focus: "20% 55%",
+          art: art.atticChair,
+          anchors: { ramona: { x: 25, y: 38 }, kit: { x: 56, y: 22 } },
+          focus: "40% 50%",
           camera: "push-in",
           transition: "cut",
           beats: [
